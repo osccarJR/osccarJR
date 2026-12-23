@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./terminal-dark.svg">
-  <img src="./terminal-light.svg" width="100%" alt="Oscar Emilio Albornoz — Software Engineer and Founder of NivuSoftware, Watones Network and Teramont Host.">
+  <img src="./terminal-light.svg" width="100%" alt="Oscar Emilio Albornoz — Software Engineer and Founder of Cimaru, Watones Network and Teramont Host.">
 </picture>
 
 <p align="center">
@@ -10,12 +10,12 @@
   <code>Discord: osccar</code>
 </p>
 
-I’m **Emilio**. I build full stack applications, backend systems and the infrastructure behind them. I’m also the owner and founder of **NivuSoftware, Watones Network and Teramont Host** — where software, gaming and hosting become real products.
+I’m **Emilio**. I build full stack applications, backend systems and the infrastructure behind them. I’m also the owner and founder of **Cimaru, Watones Network and Teramont Host** — where software, gaming and hosting become real products.
 
 ### `01` / What I’m building
 
 <p align="center">
-<a href="https://www.nivusoftware.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./venture-nivu-dark.svg"><img src="./venture-nivu-light.svg" width="32%" alt="NivuSoftware — Owner & Founder. Custom software, web applications and automation."></picture></a>
+<a href="https://cimaru.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./venture-cimaru-dark.svg"><img src="./venture-cimaru-light.svg" width="32%" alt="Cimaru — Owner & Founder. Custom software, web applications and automation."></picture></a>
 <a href="https://watones.net"><picture><source media="(prefers-color-scheme: dark)" srcset="./venture-watones-dark.svg"><img src="./venture-watones-light.svg" width="32%" alt="Watones Network — Owner & Founder. Minecraft, Java development and community."></picture></a>
 <a href="https://teramont.net"><picture><source media="(prefers-color-scheme: dark)" srcset="./venture-teramont-dark.svg"><img src="./venture-teramont-light.svg" width="32%" alt="Teramont Host — Owner & Founder. Hosting and infrastructure."></picture></a>
 </p>
@@ -23,7 +23,7 @@ I’m **Emilio**. I build full stack applications, backend systems and the infra
 <details>
 <summary>More about my work</summary>
 
-- **[NivuSoftware](https://www.nivusoftware.com/):** websites, custom applications, business systems and automation. [GitHub organization ↗](https://github.com/NivuSoftware)
+- **[Cimaru](https://cimaru.com/):** websites, custom applications, business systems and automation. [GitHub organization ↗](https://github.com/Cimaru-Software)
 - **[Watones Network](https://watones.net):** Minecraft platforms for Latin American players, custom Java development and performance optimization. [GitHub organization ↗](https://github.com/Watones)
 - **[Teramont Host](https://teramont.net):** hosting services and infrastructure for developers, creators and businesses.
 
